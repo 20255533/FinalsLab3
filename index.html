@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build a Multi-Section Responsive Page Using Grid</title>
+
+    <style type="text/css">
+        
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial;
+        }
+
+        .container{
+            width:90%;
+            margin:auto;
+        }
+
+        .row{
+            display:flex;
+            flex-wrap:wrap;
+        }
+
+        .col-12,
+        .col-9,
+        .col-6,
+        .col-3{
+            padding:0px;
+            margin:0%;
+        }
+
+        .col-12{width:100%}
+        .col-9{width:75%}
+        .col-6{width:37.5%}
+        .col-3{width:25%}
+
+        .col-6{
+            width:37.5%;
+        }
+        .sub-row{
+            display:flex;
+            justify-content:flex-end;
+        }
+        .sidebar-box{
+            height:200%;
+        }
+
+        .box{
+            background:#91fad2;
+            border:1px solid #070406;
+            padding:20px;
+            text-align:center;
+        }
+        @media(max-width:768px){
+        .col-12,
+        .col-9,
+        .col-6,
+        .col-3{
+            width:100%;
+        }
+        .sub-row{
+            justify-content:center;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <div class="row">
+            <div class="col-12 box">
+                <div class="">Header</div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-3">
+                <div class="box sidebar-box">Sidebar</div>
+            </div>
+      
+        <div class="col-9">
+            <div class="box">Main Content</div>
+        </div>
+    </div>
+
+        <div class="row sub-row">
+            <div class="col-6">
+                <div class="box">Sub Content 1</div>
+            </div>
+
+        <div class="col-6">
+            <div class="box">Sub Content 2</div>
+        </div>
+    </div>
+
+<div class="row">
+    <div class="col-12">
+        <div class="box">Footer</div>
+    </div>
+</div>
+
+</div>
+
+
+</body>
+</html>
